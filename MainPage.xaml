@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="acedeño.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,20"
+            Spacing="15">
+
+            <Label
+                Text="Registro de IESS"
+                FontAttributes="Bold"
+                FontSize="24"
+                HorizontalOptions="Center" />
+
+            <Entry x:Name="NombreEntry" Placeholder="Nombre" />
+            <Entry x:Name="ApellidoEntry" Placeholder="Apellido" />
+            <Entry x:Name="EdadEntry" Placeholder="Edad" Keyboard="Numeric" />
+            <Entry x:Name="SalarioEntry" Placeholder="Salario" Keyboard="Numeric" />
+
+            <Button
+                x:Name="CalcularBtn"
+                Text="Calcular aporte"
+                Clicked="OnCalcularClicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
